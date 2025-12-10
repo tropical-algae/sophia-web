@@ -1,0 +1,34 @@
+{
+  "name": "sophia-web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vueuse/core": "^14.0.0",
+    "autoprefixer": "^10.4.22",
+    "axios": "^1.13.2",
+    "bootstrap": "^4.6.2",
+    "gsap": "^3.13.0",
+    "markdown-it": "^14.1.0",
+    "pinia": "^3.0.4",
+    "postcss": "^8.5.6",
+    "vite-svg-loader": "^5.1.0",
+    "vue": "^3.5.24",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-vue": "^6.0.2",
+    "@vue/tsconfig": "^0.8.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4",
+    "vite-plugin-vue-devtools": "^8.0.5",
+    "vue-tsc": "^3.1.4"
+  }
+}
